@@ -1,0 +1,6 @@
+<p align="center"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: large;"><strong>ACKNOWLEDGEMENT</strong></span></span></p>
+<p align="center">&nbsp;</p>
+<p align="justify"><em><span style="color: #333333;">We&nbsp;would like to express our special thanks of gratitude to HOD (Dept of Computer Science),coordinator and our guide Dr. Nismon Rio who gave us the golden opportunity to do this project on the topic Database Management and Web Technology, which also helped us in doing a lot of Research and we came to know about so many new things I am really thankful to them.</span></em></p>
+<p align="center">&nbsp;</p>
+<p align="center"><em><span style="color: #333333;">This project helped us to search in different field and widen our thoughts and creativity to higher level and make us understand the topic.</span></em></p>
+<p align="center"><span style="color: #333333;"><br /> </span><em><span style="color: #333333;">Secondly, we would also like to thank our friends who helped us a lot in finalizing this project within the limited time frame.</span></em></p>
