@@ -1,4 +1,4 @@
-<p align="center"><span style="font-size: 50;"><strong>Table of Content</strong></span></p>
+<p align="center"><span style="font-size: large;"><strong>Table of Content</strong></span></p>
 <p align="center">&nbsp;</p>
 <p><strong>i. Acknowledgement</strong></p>
 <p><strong>ii. Abstract</strong></p>
