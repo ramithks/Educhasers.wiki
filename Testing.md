@@ -352,10 +352,48 @@
 
 ![tb1](https://github.com/ramithKS/Educhasers/blob/master/resources_wiki/tb1.png)
 
+<p style="text-align: left;" align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"> Table 5.2.2</span></span></p>
+<p>&nbsp;</p>
 
 ![tb2](https://github.com/ramithKS/Educhasers/blob/master/resources_wiki/tb2.png)
+
+<p align="left"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Table 5.2.2.1</span></span></p>
 
 ![tb3](https://github.com/ramithKS/Educhasers/blob/master/resources_wiki/tb3.png)
 
 ![tb4](https://github.com/ramithKS/Educhasers/blob/master/resources_wiki/tb4.png)
+
+<p align="center"><span style="font-size: x-large;"><strong>Software Release Notes</strong></span></p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p><span style="font-size: medium;"><strong>Product/Project: Educhasers</strong></span></p>
+<p><span style="font-size: medium;"><strong>Release Date: 07-03-2020</strong></span></p>
+<p><span style="font-size: medium;"><strong>Description:</strong></span><span style="font-size: medium;"> This release includes a fix for the critical security vulnerability on admin, teacher, student and some minor feature improvements</span></p>
+<p><span style="font-size: medium;"><strong>Fixes: </strong></span></p>
+<ol>
+<li>
+<p><span style="font-size: medium;">Tried our best for fixing of data leakage issue in this page.</span></p>
+</li>
+<li>
+<p><span style="font-size: medium;">Tried our best to give correct and valid Inputs and outputs</span></p>
+</li>
+<li>
+<p><span style="font-size: medium;">Tried to give our best to validate negative inputs.</span></p>
+</li>
+</ol>
+<p><span style="font-size: medium;"><strong>Improvements: </strong></span></p>
+<ol>
+<li>
+<p><span style="font-size: medium;">Need to improve hashing of data in database.</span></p>
+</li>
+<li>
+<p><span style="font-size: medium;">Need to improve Data Security</span></p>
+</li>
+<li>
+<p><span style="font-size: medium;">Need to improve Integration of Data</span></p>
+</li>
+</ol>
+<p>&nbsp;</p>
+<p><span style="font-size: medium;"><strong>Known issues (if any):</strong></span></p>
+<p><span style="font-size: medium;">Issue of taking Negative values for salary and some other properties in admin dashboard. </span></p>
 
