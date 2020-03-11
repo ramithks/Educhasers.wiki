@@ -32,3 +32,17 @@
 
 ![int2](https://github.com/ramithKS/Educhasers/blob/master/resources_wiki/int2.png)
 
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Figure 5.1.2.2(b) &ndash; Integration Testing</span></span></p>
+<p align="justify">&nbsp;</p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><strong>3. Regression Testing:</strong></span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">As we followed manual regression testing for the testing of the Educhasers software.</span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Manual regression testing was performed at the end of each iteration of our software development. Regression testing fully relied on test cases written during the development phase. We regularly revised the test suite to delete obsolete or inefficient test cases. This helped to keep the regression test suite relatively stable (200 &ndash; 220 test cases) and avoid unnecessary sprawling.</span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">In the course of the project, one of the most frequently changed features was home page management. And regression testing revealed that related functionality suffered with each new adjustment. Another issue found was the crashed database during database connections for admin and student login pages.</span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><strong>4. Smoke Testing:</strong></span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: large;">We used this smoke testing a verification method that can ensure that the product is stable and 100% functional. In short, it&rsquo;s the easiest method available to test all the functionalities of Educhasers.</span></span></p>
+<p align="justify">&nbsp;</p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: large;">As soon we are done with the development phase of our software we started firstly checking whether the software is up to the requirements of the project or not after qualifying this phase then we started going into the Educhasers website to check the functionalities of each module whether they are working with the expected standards are not. </span></span></p> 
+<p align="justify">&nbsp;</p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: large;">This test is performed to Educhasers software to make sure that the build is stable enough to undergo regression and functional testing.</span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: large;">By validating this testing we came to know the stability of Educhasers and by this, we started improving the same for Educhasers.</span></span></p>
+
