@@ -46,3 +46,315 @@
 <p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: large;">This test is performed to Educhasers software to make sure that the build is stable enough to undergo regression and functional testing.</span></span></p>
 <p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: large;">By validating this testing we came to know the stability of Educhasers and by this, we started improving the same for Educhasers.</span></span></p>
 
+![smk](https://github.com/ramithKS/Educhasers/blob/master/resources_wiki/smk.png)
+
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><strong>5. System Testing:</strong></span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">This system testing is basically a part of software testing.</span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">To test the Educhasers as a whole, requirements, and expectations should be clear and we need to understand the real-time usage of the application too.</span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Also, most used third-party tools, versions of OSes, flavors and architecture of OSes can affect the system&rsquo;s functionality, performance, security, recoverability or install ability.</span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Therefore, while testing the Educhasers a clear picture of how the application is going to be used and what kind of issues it can face in real-time can be helpful.</span></span></p>
+<ol type="a">
+<li>
+<p align="justify"><span style="color: #3a3a3a;"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><strong>Functionality Testing: </strong></span></span></span><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">We tested Educhasers for the functionality of the product whether it is working as per the requirements defined, within the capabilities of the system. This testing fails for the Educhasers as the admin and the student dashboards functionalities failed to work as per the requirements and thus started developing some of the useful modules to endure that they start working according to the requirements specified.</span></span></p>
+</li>
+</ol>
+<p align="justify"><br /> </p>
+<ol start="2" type="a">
+<li>
+<p align="justify"><span style="color: #3a3a3a;"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><strong>Recoverability Testing: </strong></span></span></span><span style="color: #3a3a3a;"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">We did recovery testing to make sure how well the system recovers from various input errors and other failure situations. Educhasers failed to recover the data whenever the system fails means whenever the wrong data or input have been entered.</span></span></span></p>
+</li>
+<li>
+<p align="justify"><span style="color: #3a3a3a;"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><strong>Interoperability Testing:</strong></span></span></span><span style="color: #3a3a3a;"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"> This testing is done to make sure whether the system can operate well with third-party products or not. As Educhasers satisfies all conditions for this testing as Educhasers allows all third-party products to include in it as we did the same for the application form for the student enrollments and the subscribe page and also for the payment page hence Educhasers satisfies the condition.</span></span></span></p>
+</li>
+<li>
+<p align="justify"><span style="color: #3a3a3a;"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><strong>Performance Testing:</strong></span></span></span><span style="color: #3a3a3a;"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"> This testing is done to make sure the system&rsquo;s performance under the various conditions, in terms of performance characteristics. Educhasers Website failed to perform its functionalities in this testing. </span></span></span></p>
+</li>
+<li>
+<p align="justify"><span style="color: #3a3a3a;"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><strong>Scalability Testing:</strong></span></span></span><span style="color: #3a3a3a;"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"> This testing is done to make sure the system&rsquo;s scaling abilities in various terms like user scaling, geographic scaling, and resource scaling. Educhasers failed this scalability testing.</span></span></span></p>
+</li>
+<li>
+<p align="justify"><span style="color: #3a3a3a;"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><strong>Reliability Testing:</strong></span></span></span><span style="color: #3a3a3a;"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"> This testing is done to make sure the system can be operated for a longer duration without developing failures.</span></span></span></p>
+</li>
+<li>
+<p align="justify"><span style="color: #3a3a3a;"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><strong>Regression Testing:</strong></span></span></span><span style="color: #3a3a3a;"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"> This testing is done to make sure the system&rsquo;s stability as it passes through an integration of different subsystems and maintenance tasks.</span></span></span></p>
+</li>
+<li>
+<p align="justify"><span style="color: #3a3a3a;"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><strong>Documentation Testing:</strong></span></span></span><span style="color: #3a3a3a;"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"> This testing is done to make sure that the system&rsquo;s user guide and other help topics documents are correct and usable.</span></span></span></p>
+</li>
+<li>
+<p align="justify"><span style="color: #3a3a3a;"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><strong>Security Testing:</strong></span></span></span><span style="color: #3a3a3a;"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"> This testing is done to make sure that the system does not allow unauthorized access to data and resources.</span></span></span></p>
+</li>
+</ol>
+<p align="justify"><br /> </p>
+<p align="justify">&nbsp;</p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: large;"><strong>5.2 Test Cases and Reports</strong></span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: large;"><strong>5.2.1 Test Cases</strong></span></span></p>
+<ol>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: large;"><strong>Usability Testing: </strong></span></span></p>
+</li>
+</ol>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Web page content should be correct without any spelling or grammatical errors</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has passed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">All fonts should be the same as per the requirements.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">All the text should be properly aligned.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<p align="justify"><br /> </p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">All the error messages should be correct without any spelling or grammatical errors and the error message should match with the field label.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has passed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Tooltip text should be there for every field.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">All the fields should be properly aligned.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has passed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Enough space should be provided between field labels, columns, rows, and error messages.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has passed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">All the buttons should be in a standard format and size.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">The home link should be there on every single page.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Disabled fields should be grayed out.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Check for broken links and images.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">A confirmation message should be displayed for any kind of update and delete operation.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Check the site on different resolutions (640 x 480, 600x800 etc.?)</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Check the end-user can run the system without frustration.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Check the tab should work properly.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has passed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">The scroll bar should appear only if required.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has passed the above test</em></span></span></p>
+<p align="justify"><br /> </p>
+<ol start="2">
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: large;"><strong>Compatibility Testing:</strong></span></span></p>
+</li>
+</ol>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">-&gt; Test the website in different browsers (IE, Firefox, Chrome, Safari, Opera) and ensure the website is displaying properly.</span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">-&gt; Test the HTML version being used is compatible with appropriate browser versions.</span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has passed the above test</em></span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">-&gt; Test the images display correctly in different browsers.</span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">-&gt; Test the fonts are usable in different browsers.</span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">-&gt; Test the javascript code is used in different browsers.</span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">-&gt; Test the Animated GIF across different browsers.</span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<ol start="3">
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: large;"><strong>Database Testing:</strong></span></span></p>
+</li>
+</ol>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Verify the database name: The database name should match the specifications.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has passed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Verify the Tables, columns, column types and defaults: All things should match with the specifications.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has passed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Verify whether the column allows a null or not.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has passed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Verify the Primary and foreign keys of each table.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has passed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Verify the Stored Procedure:</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Test whether the Stored procedure is installed or not.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Verify the Stored procedure name</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Verify the parameter names, types and number of parameters.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has passed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Test the parameters if they are required or not.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Test the stored procedure by deleting some parameters</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Test when the output is zero, the zero records should be affected.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Test the stored procedure by writing simple<a href="https://www.guru99.com/sql.html"> SQL </a>queries.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Test whether the stored procedure returns the values</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has passed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Test the stored procedure with sample input data.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has passed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Verify the behavior of each flag in the table.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Verify the data gets properly saved into the database after each page submission.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has passed the above test</em></span></span></p>
+<ol start="4">
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: large;"><strong>Validation Testing </strong></span></span></p>
+</li>
+</ol>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Validation of the student login and admin login form </span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has passed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Validation for the database connectivity form </span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has passed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Validation for the Subscribe</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Validation of the Newsletter</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<ul>
+<li>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;">Validation for the user privileges to access data from the database.</span></span></p>
+</li>
+</ul>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: medium;"><em>Educhasers project has failed the above test</em></span></span></p>
+<p align="justify"><span style="font-family: 'Times New Roman', serif;"><span style="font-size: large;"><strong> 
+
+<p align="justify">&nbsp;</p>
+<p align="justify"><strong><span style="font-family: 'Times New Roman', serif;"><span style="font-size: large;"> 5.2.2 Reports</span></span></strong></p>
+
+![tb1](https://github.com/ramithKS/Educhasers/blob/master/resources_wiki/tb1.png)
+
+![tb2](https://github.com/ramithKS/Educhasers/blob/master/resources_wiki/tb2.png)
+
+![tb3](https://github.com/ramithKS/Educhasers/blob/master/resources_wiki/tb3.png)
+
+![tb4](https://github.com/ramithKS/Educhasers/blob/master/resources_wiki/tb4.png)
+
